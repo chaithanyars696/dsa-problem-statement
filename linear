@@ -1,0 +1,9 @@
+roll_number = [101, 102, 103, 104, 105]
+target = 104
+
+if target in roll_number:
+    index = roll_number.index(target)
+    print("Roll number found at index", index)
+else:
+    print("Roll number not found")
+    
