@@ -1,0 +1,8 @@
+products = {'rice', 'sugar', 'milk', 'oil', 'soap'}
+target = 'milk'
+
+if target in products:
+    print("Product found")
+else:
+    print("Product not found")
+    
